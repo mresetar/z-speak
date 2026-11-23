@@ -4,7 +4,7 @@ params:
   expansion: "IBM Dependency Based Build (DBB)"
   short: "Builds COBOL and PL/I from Git with real dependency analysis, so mainframe code fits an ordinary CI/CD pipeline."
   aka: ["DBB", "zAppBuild"]
-  related: ["Endevor", "COBOL", "Copybook", "Zowe", "Z Open Automation Utilities", "Wazi Deploy", "Git on z/OS", "CI/CD Pipeline", "VS Code"]
+  related: ["Endevor", "Endevor Processor Group", "COBOL", "Copybook", "Zowe", "Z Open Automation Utilities", "Wazi Deploy", "Git on z/OS", "CI/CD Pipeline", "VS Code"]
   ref: { title: "IBM/dbb-zappbuild on GitHub", url: "https://github.com/IBM/dbb-zappbuild" }
   links:
     - title: "IBM Docs: IBM Dependency Based Build overview"

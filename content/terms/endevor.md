@@ -5,7 +5,7 @@ params:
   short: "The dominant mainframe source control and promotion system — code moves through environments under its control, not yours."
   ref: { title: "Broadcom — Endevor Software Change Manager", url: "https://techdocs.broadcom.com/us/en/ca-mainframe-software/traditional-management/ca-endevor-software-change-manager.html" }
   aka: ["ChangeMan ZMF", "SCLM", "SCM"]
-  related: ["PDS", "Load Module", "Dependency Based Build", "COBOL", "Panvalet", "Librarian", "Git on z/OS", "CI/CD Pipeline"]
+  related: ["Endevor Processor", "Endevor Processor Group", "PDS", "Load Module", "Dependency Based Build", "COBOL", "Panvalet", "Librarian", "Git on z/OS", "CI/CD Pipeline"]
 categories: ["Development"]
 tags: ["development", "governance"]
 ---
