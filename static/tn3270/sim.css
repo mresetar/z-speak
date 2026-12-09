@@ -154,4 +154,6 @@ kbd { font-family: var(--mono); font-size: .78em; border: 1px solid currentColor
   .connbar input:not([type]) { width: 9rem; }
   .connbar .model { display: none; }
   .term { padding: 10px 6px 6px; }
+  .keymap th, .keymap td { padding: .35rem .3rem; }
+  .keymap td { overflow-wrap: anywhere; }
 }

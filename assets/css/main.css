@@ -257,7 +257,8 @@ kbd {
 .chip-cat { background: var(--cat); color: var(--cat-ink, #fff); font-weight: 600; }
 .chip-cat:hover { color: var(--cat-ink, #fff); opacity: .85; }
 
-.prose { max-width: 44rem; font-size: 1.04rem; line-height: 1.7; }
+.prose { max-width: 44rem; font-size: 1.04rem; line-height: 1.7; min-width: 0; }
+.prose :not(pre) > code { overflow-wrap: anywhere; }
 .prose > p:first-child { margin-top: 0; }
 .prose strong { font-weight: 650; }
 .prose h2 { font-size: 1.25rem; margin: 2rem 0 .5rem; }
@@ -310,7 +311,7 @@ kbd {
 
 @media (max-width: 56rem) {
   .hero-inner { grid-template-columns: 1fr; gap: 1.75rem; padding-block: 2rem 2.25rem; }
-  .term-layout { grid-template-columns: 1fr; gap: 1.5rem; }
+  .term-layout { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
   .side { position: static; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
   .cmd label span { display: none; }
   .letter-block { scroll-margin-top: 13rem; }
